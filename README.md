@@ -72,8 +72,6 @@ stateDiagram-v2
 
 ## Компіляція та запуск тестів
 
-Відкрийте PowerShell у корені проєкту й виконайте команди послідовно:
-
 ```powershell
 $ghdl = 'C:\Users\gmixa\Downloads\ghdl-mcode-6.1.0-ucrt64\bin\ghdl.exe'
 & $ghdl -a --std=08 src\i2c_clock_divider.vhd src\i2c_tx.vhd src\i2c_rx.vhd src\i2c_master.vhd tb\tb_i2c_clock_divider.vhd tb\i2c_slave_model.vhd tb\i2c_tb.vhd
